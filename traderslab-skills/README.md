@@ -1,4 +1,4 @@
-# 🧠 TradersLAB Skills
+# TradersLAB Skills
 
 A collection of custom AI skills built for [Claude](https://claude.ai) (Anthropic) — designed for trading, investment analysis, financial modeling, and community management.
 
